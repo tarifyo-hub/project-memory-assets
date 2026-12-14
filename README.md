@@ -18,6 +18,8 @@ https://raw.githubusercontent.com/tarifyo-hub/project-memory-assets/main/<filena
 | tarifyo-logo.png | 138 KB | TarifYO! logo (light/transparent bg) |
 | tarifyo-logo-dark.png | 51 KB | TarifYO! logo (dark background) |
 | tarifyo-favicon.png | 59 KB | TarifYO! favicon |
+| tarifyo-logo-mail.png | | TarifYO! logo for e-mail signature (thin white outline, readable in dark mode) |
+| baufiremote-mail.png | | BaufiRemote icon for e-mail signature (thin white outline) |
 
 ## Source
 
