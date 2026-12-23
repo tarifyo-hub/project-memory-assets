@@ -20,6 +20,7 @@ https://raw.githubusercontent.com/tarifyo-hub/project-memory-assets/main/<filena
 | tarifyo-favicon.png | 59 KB | TarifYO! favicon |
 | tarifyo-logo-mail-v4.png | | TarifYO! logo for e-mail signature (thin white outline, readable in dark mode) |
 | baufiremote-mail-v2.png | | BaufiRemote icon for e-mail signature (thin white outline) |
+| baufiremote-mail-v3.png | 10 KB | BaufiRemote icon (new, corrected house corner, navy #1a2332) for e-mail signature, thin white outline, 140x117 px, shown at 35x29 px |
 
 ## Source
 
